@@ -1,0 +1,28 @@
+Package: DynamicRanking
+Type: Package
+Title: Algorithms for Dynamic Dominance Ranking
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Mengjia Liu", "Canwei Xia",
+      email = "202321200073@mail.bnu.edu.cn",
+      role = c("aut", "cre")
+    )
+  )
+Description: Four core functions for dynamic dominance ranking.
+    dynamic_ds function executes the interval-based Dynamic David’s score method,
+    ml_elo and by_elo implement the maximum likelihood and Bayesian variants of Elo-rating,
+    modified_massey function implements temporally-weighted dynamic Massey method.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.2.3
+Imports: 
+    EloRating,
+    rstan,
+    stats
+Depends: 
+    R (>= 2.10)
+RemoteType: local
+RemotePkgRef: local::C:/Users/lenovo/Documents/DynamicRanking
+RemoteUrl: C:/Users/lenovo/Documents/DynamicRanking
